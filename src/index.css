@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Noto Serif SC", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-paper-50: #1a1a1a;
+  --color-paper-100: #121212;
+  --color-paper-200: #0a0a0a;
+  --color-paper-300: #2d2d2d;
+  
+  --color-ink-900: #e8dfd1;
+  --color-ink-800: #d1c7ba;
+  --color-ink-700: #a39c94;
+  --color-ink-50: #1a1a1a;
+}
+
+@layer base {
+  body {
+    @apply bg-paper-100 text-ink-900 font-sans antialiased selection:bg-ink-700 selection:text-paper-100 overflow-x-hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.writing-container {
+  @apply max-w-3xl mx-auto px-4 py-8;
+}
+
+.card-elegant {
+  @apply bg-paper-50 border border-paper-300 rounded-2xl shadow-lg hover:border-ink-700 transition-all duration-300;
+}
+
+.input-elegant {
+  @apply w-full bg-transparent border-b border-paper-300 focus:border-ink-900 focus:outline-none py-3 transition-colors duration-200 font-serif text-ink-900 placeholder:text-paper-300;
+}
+
+.button-ink {
+  @apply bg-ink-900 text-paper-200 px-6 py-3 rounded-full hover:bg-white hover:text-black transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-30 active:scale-95;
+}
+
+.markdown-body {
+  @apply font-serif leading-relaxed text-lg text-ink-800;
+}
+
+.markdown-body p {
+  @apply mb-4 last:mb-0;
+}
+
+/* 手机底部导航 */
+.mobile-nav {
+  @apply fixed bottom-0 left-0 right-0 h-16 bg-paper-200/90 backdrop-blur-md border-t border-paper-300 flex items-center justify-around z-50 md:hidden;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (max-width: 768px) {
+  main {
+    @apply ml-0 pb-24;
+  }
+  .sidebar-hidden {
+    @apply hidden;
+  }
+}
+
+.glass {
+  @apply bg-paper-100/50 backdrop-blur-lg border border-white/5;
+}

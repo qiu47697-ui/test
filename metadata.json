@@ -1,0 +1,8 @@
+{
+  "name": "墨魂 (Writer's Soul)",
+  "description": "一个为创作者设计的写作辅助工具。支持多角色设定管理、基于角色性格与个人风格的 AI 创作续写，以及灵感激发功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
